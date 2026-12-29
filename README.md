@@ -1,4 +1,4 @@
-# Reverse Engineering the University of Houston Dining Hall API
+# University of Houston Dine On Campus API Client
 
 A Python CLI that fetches menus for Cougar Woods and Moody Towers from the Dine On Campus API. It prints a summary by dining hall, meal, and station and exports the results to JSON.
 
